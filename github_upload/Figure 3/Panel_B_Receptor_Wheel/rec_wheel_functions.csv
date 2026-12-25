@@ -1,0 +1,69 @@
+receptor,rec_class,source,tier,fun_label,fun_wrapped,direction,truncated,go_id,evidence,form,qualifier,full_text,pmids,fun_label_short,short_source
+AR,nuclear hormone receptor,GO,1,extrinsic apoptotic signaling pathway,"extrinsic apoptotic
+signaling pathway",DOWN,,GO:2001237,IDA,prefix,acts_upstream_of,negative regulation of extrinsic apoptotic signaling pathway,21310825,extrinsic apoptotic signaling pathway,GO term name (no shorter exact synonym)
+AR,nuclear hormone receptor,GO,1,cell population proliferation,"cell population
+proliferation",UP,,GO:0008284,IDA,prefix,involved_in,positive regulation of cell population proliferation,17277772,cell proliferation,"GO exact synonym: up regulation of cell proliferation (QuickGO, 14 Dec 2026)"
+AR,nuclear hormone receptor,GO,1,integrin biosynthetic process,"integrin biosynthetic
+process",UP,,GO:0045726,IDA,prefix,involved_in,positive regulation of integrin biosynthetic process,21310825,integrin synthesis,"GO exact synonym: positive regulation of integrin synthesis (QuickGO, 14 Dec 2026)"
+AR,nuclear hormone receptor,GO,1,miRNA transcription,miRNA transcription,UP,,GO:1902895,IDA,prefix,involved_in,positive regulation of miRNA transcription,25802280,miRNA transcription,GO term name (no shorter exact synonym)
+CAR3,nuclear hormone receptor,GO,2,transcription by RNA polymerase II,"transcription by RNA
+polymerase II",UP,,GO:0045944,IDA,prefix,involved_in,positive regulation of transcription by RNA polymerase II,11114890,transcription by RNA polymerase II,GO term name (no shorter exact synonym)
+FXR,nuclear hormone receptor,GO,1,tumor necrosis factor production,"tumor necrosis factor
+production",DOWN,,GO:0032720,IDA,prefix,involved_in,negative regulation of tumor necrosis factor production,21242261,TNF production,"GO exact synonym: negative regulation TNF production (QuickGO, 14 Dec 2026)"
+FXR,nuclear hormone receptor,GO,1,type II interferon production,"type II interferon
+production",DOWN,,GO:0032689,IDA,prefix,involved_in,negative regulation of type II interferon production,21242261,type II interferon production,GO term name (no shorter exact synonym)
+FXR,nuclear hormone receptor,GO,1,very-low-density lipoprotein particle remodeling,"very-low-density
+lipoprotein particle
+remodeling",DOWN,,GO:0010903,IDA,prefix,acts_upstream_of_or_within,negative regulation of very-low-density lipoprotein particle remodeling,27471003,VLDL remodeling,"GO exact synonym: negative regulation of VLDL remodeling (QuickGO, 14 Dec 2026)"
+FXR,nuclear hormone receptor,GO,1,interleukin-17 production,interleukin-17 production,UP,,GO:0032740,IDA,prefix,involved_in,positive regulation of interleukin-17 production,21242261,IL-17 production,"GO exact synonym: positive regulation of IL-17 production (QuickGO, 14 Dec 2026)"
+FXR,nuclear hormone receptor,GO,1,phosphatidic acid biosynthetic process,"phosphatidic acid
+biosynthetic process",UP,,GO:1905695,IDA,prefix,involved_in,positive regulation of phosphatidic acid biosynthetic process,23767959,phosphatidic acid synthesis,"GO exact synonym: positive regulation of phosphatidic acid synthesis (QuickGO, 14 Dec 2026)"
+GR,nuclear hormone receptor,GO,1,miRNA transcription,miRNA transcription,UP,,GO:1902895,IDA,prefix,involved_in,positive regulation of miRNA transcription,27334923,miRNA transcription,GO term name (no shorter exact synonym)
+PPARa,nuclear hormone receptor,GO,1,cholesterol storage,cholesterol storage,DOWN,,GO:0010887,IDA,prefix,involved_in,negative regulation of cholesterol storage,19114110,cholesterol storage,GO term name (no shorter exact synonym)
+PPARa,nuclear hormone receptor,GO,1,glycolysis,glycolysis,DOWN,,GO:0045820,IDA,prefix,involved_in,negative regulation of glycolysis,19955185,glycolysis,GO term name (no shorter exact synonym)
+PPARa,nuclear hormone receptor,GO,1,inflammatory response,inflammatory response,DOWN,,GO:0050728,IDA,prefix,involved_in,negative regulation of inflammatory response,21636785,inflammatory response,GO term name (no shorter exact synonym)
+PPARa,nuclear hormone receptor,GO,1,leukocyte cell-cell adhesion,"leukocyte cell-cell
+adhesion",DOWN,,GO:1903038,IDA,prefix,involved_in,negative regulation of leukocyte cell-cell adhesion,21636785,leukocyte adhesion,"GO exact synonym: down regulation of leukocyte adhesion (QuickGO, 14 Dec 2026)"
+PPARa,nuclear hormone receptor,GO,1,macrophage derived foam cell differentiation,"macrophage derived foam
+cell differentiation",DOWN,,GO:0010745,IDA,prefix,involved_in,negative regulation of macrophage derived foam cell differentiation,12700342;19114110,macrophage derived foam cell differentiation,GO term name (no shorter exact synonym)
+PPARg,nuclear hormone receptor,GO,1,MAPK cascade,MAPK cascade,DOWN,,GO:0043409,IDA,prefix,involved_in,negative regulation of MAPK cascade,18382765,MAPK cascade,GO term name (no shorter exact synonym)
+PPARg,nuclear hormone receptor,GO,1,angiogenesis,angiogenesis,DOWN,,GO:0016525,IDA,prefix,involved_in,negative regulation of angiogenesis,28566713,angiogenesis,GO term name (no shorter exact synonym)
+PPARg,nuclear hormone receptor,GO,1,blood vessel endothelial cell migration,"blood vessel endothelial
+cell migration",DOWN,,GO:0043537,IDA,prefix,involved_in,negative regulation of blood vessel endothelial cell migration,28566713,blood vessel endothelial cell migration,GO term name (no shorter exact synonym)
+PPARg,nuclear hormone receptor,GO,1,cholesterol storage,cholesterol storage,DOWN,,GO:0010887,IDA,prefix,involved_in,negative regulation of cholesterol storage,19114110,cholesterol storage,GO term name (no shorter exact synonym)
+PPARg,nuclear hormone receptor,GO,1,extracellular matrix assembly,"extracellular matrix
+assembly",DOWN,,GO:1901202,IDA,prefix,involved_in,negative regulation of extracellular matrix assembly,25704091,extracellular matrix assembly,GO term name (no shorter exact synonym)
+PXR,nuclear hormone receptor,GO,2,DNA-templated transcription,"DNA-templated
+transcription",DOWN,,GO:0045892,IDA,prefix,acts_upstream_of_or_within,negative regulation of DNA-templated transcription,11891224,DNA-templated transcription,GO term name (no shorter exact synonym)
+PXR,nuclear hormone receptor,GO,2,DNA-templated transcription,"DNA-templated
+transcription",UP,,GO:0045893,IDA,prefix,involved_in,positive regulation of DNA-templated transcription,12578355,DNA-templated transcription,GO term name (no shorter exact synonym)
+PXR,nuclear hormone receptor,GO,2,transcription by RNA polymerase II,"transcription by RNA
+polymerase II",UP,,GO:0045944,IDA,prefix,involved_in,positive regulation of transcription by RNA polymerase II,11114890;12909012;23602807,transcription by RNA polymerase II,GO term name (no shorter exact synonym)
+RORgt,nuclear hormone receptor,GO,2,transcription by RNA polymerase II,"transcription by RNA
+polymerase II",DOWN,,GO:0000122,IDA,prefix,involved_in,negative regulation of transcription by RNA polymerase II,20427770,transcription by RNA polymerase II,GO term name (no shorter exact synonym)
+VDR,nuclear hormone receptor,GO,1,cell population proliferation,"cell population
+proliferation",DOWN,,GO:0008285,IDA,prefix,involved_in,negative regulation of cell population proliferation,16549446,cell proliferation,"GO exact synonym: down regulation of cell proliferation (QuickGO, 14 Dec 2026)"
+VDR,nuclear hormone receptor,GO,1,vitamin D receptor signaling pathway,"vitamin D receptor
+signaling pathway",UP,,GO:0070564,IDA,prefix,involved_in,positive regulation of vitamin D receptor signaling pathway,20171278,VDR signaling pathway,"GO exact synonym: positive regulation of VDR signaling pathway (QuickGO, 14 Dec 2026)"
+AHR,aryl hydrocarbon receptor (bHLH-PAS),GO,1,T cell mediated immune response to tumor cell,"T cell mediated immune
+response to tumor cell",DOWN,,GO:0002841,IDA,prefix,involved_in,negative regulation of T cell mediated immune response to tumor cell,32818467,T cell mediated immune response to tumor cell,GO term name (no shorter exact synonym)
+AHR,aryl hydrocarbon receptor (bHLH-PAS),GO,1,inflammatory response,inflammatory response,DOWN,,GO:0050728,IDA,prefix,involved_in,negative regulation of inflammatory response,29454749,inflammatory response,GO term name (no shorter exact synonym)
+MRGPRE,"GPCR, rhodopsin-like",GO,1,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,"adenylate cyclase-
+activating G protein-
+coupled bile acid receptor
+signaling pathway",UP,,GO:0038184,IDA,verb,involved_in,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,40446798,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,GO term name (no shorter exact synonym)
+MRGPRE,"GPCR, rhodopsin-like",GO,1,adenylate cyclase-activating G protein-coupled receptor signaling pathway,"adenylate cyclase-
+activating G protein-
+coupled receptor signaling
+pathway",UP,,GO:0007189,IDA,verb,involved_in,adenylate cyclase-activating G protein-coupled receptor signaling pathway,40446798,adenylate cyclase-activating GPCR signaling pathway,"GO exact synonym: adenylate cyclase-activating GPCR signaling pathway (QuickGO, 14 Dec 2026)"
+MRGPRE,"GPCR, rhodopsin-like",GO,1,insulin secretion involved in cellular response to glucose stimulus,"insulin secretion involved
+in cellular response to
+glucose stimulus",UP,,GO:0035774,IDA,prefix,acts_upstream_of,positive regulation of insulin secretion involved in cellular response to glucose stimulus,40446798,insulin secretion in response to glucose,"GO exact synonym: positive regulation of insulin secretion in response to glucose (QuickGO, 14 Dec 2026)"
+MRGPRX4,"GPCR, rhodopsin-like",GO,1,phospholipase C-activating G protein-coupled receptor signaling pathway,"phospholipase C-activating
+G protein-coupled receptor
+signaling pathway",UP,,GO:0007200,IDA,verb,involved_in,phospholipase C-activating G protein-coupled receptor signaling pathway,30768591;31068464;31500698;34789874;38718132;39476841,PLC-activating GPCR signaling pathway,"GO exact synonym: PLC-activating GPCR signaling pathway (QuickGO, 14 Dec 2026)"
+TGR5,"GPCR, rhodopsin-like",GO,1,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,"adenylate cyclase-
+activating G protein-
+coupled bile acid receptor
+signaling pathway",UP,,GO:0038184,IDA,verb,involved_in,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,12419312;12524422;32698187;32747649;35858343,adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway,GO term name (no shorter exact synonym)
+EphA2,ephrin receptor tyrosine kinase,GO,1,cell migration,cell migration,UP,,GO:0030335,IDA,prefix,involved_in,positive regulation of cell migration,24002999,cell migration,GO term name (no shorter exact synonym)

@@ -1,0 +1,15 @@
+receptor,gene,acc,note,rec_class,class_source,outer_source,n_go_all,n_go_kept,n_prose,n_tier2,n_drawn,n_omitted
+AR,AR,P10275,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),6,4,4,4,4,0
+CAR3,NR1I3,Q14994,"Label kept as CAR3 because that is what the source paper assayed (Rimal 2024, R11) and what the field uses. NOTE the seam: UniProt has no CAR3 entry, so Q14994 and every GO term on this wedge describe full-length CAR/NR1I3. CAR3 is a splice variant with a 5-aa APYLT insertion that is ligand-activated rather than constitutive, does not translocate to the nucleus (PMID 19820207) and has compromised DNA binding and coactivator recruitment (PMID 12799447). Across all 18 CAR3 papers it is used as a reporter for detecting CAR ligands, not as a receptor with its own biology; regulatory guidance treats CAR3 reporter assays as a CAR surrogate (PMID 29673940).",nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),"GO (IDA, other)",0,0,2,1,1,0
+FXR,NR1H4,Q96RI1,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),15,5,17,4,5,0
+GR,NR3C1,P04150,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),1,1,1,3,1,0
+PPARa,PPARA,Q07869,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),17,7,5,3,5,2
+PPARg,PPARG,P37231,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),31,16,4,4,5,11
+PXR,NR1I2,O75469,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),"GO (IDA, other)",0,0,2,3,3,0
+RORgt,RORC,P51449,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),"GO (IDA, other)",1,0,5,1,1,0
+VDR,VDR,P11473,,nuclear hormone receptor,InterPro IPR001628 + UniProt SIMILARITY (agree),GO (directional),5,2,1,3,2,0
+AHR,AHR,P35869,,aryl hydrocarbon receptor (bHLH-PAS),InterPro IPR039091; UniProt records no SIMILARITY comment for AHR,GO (directional),2,2,8,1,2,0
+MRGPRE,MRGPRE,Q86SM8,,"GPCR, rhodopsin-like",InterPro IPR017452 + UniProt SIMILARITY (agree),GO (directional),3,3,3,0,3,0
+MRGPRX4,MRGPRX4,Q96LA9,,"GPCR, rhodopsin-like",InterPro IPR017452 + UniProt SIMILARITY (agree),GO (directional),2,1,3,0,1,0
+TGR5,GPBAR1,Q8TDU6,,"GPCR, rhodopsin-like",InterPro IPR017452 + UniProt SIMILARITY (agree),GO (directional),3,1,5,0,1,0
+EphA2,EPHA2,P29317,,ephrin receptor tyrosine kinase,InterPro IPR001090 + UniProt SIMILARITY (agree),GO (directional),3,1,3,0,1,0

@@ -1,0 +1,17 @@
+# Figures from the Bile Acids in Aging Review
+
+# Figure 3 legend
+Bile acid receptors and the processes they regulate. a) Bile acid–receptor pairs reported in the literature, separated by the type of experiment behind each pair. Top, direct binding evidence: the source reports a physical binding measurement (crystal or cryo-EM structure, surface plasmon resonance, microscale thermophoresis, thermal shift, radioligand competition, or displacement of a known ligand). Bottom, functional ligand-assay evidence: the source reports a ligand assay at the receptor (reporter, transactivation, EC50/IC50, cAMP or G-protein recruitment). Red, the bile acid activates the receptor; blue, inhibits it; brown, context-dependent. Numbers in parentheses give the number of bile acids reported for that receptor in that panel; (0) means no pair of that evidence type. Boxed names are aging-associated bile acids. b) The 14 bile acid receptors grouped by receptor family (inner ring), with the Gene Ontology biological processes each one regulates (outer ring). Only GO annotations supported by a direct assay (IDA evidence code) and stating a direction are shown; the outer band shows whether the receptor up-regulates (red) or down-regulates (blue) the process, and icons depict each process.
+
+# Figure 3 discussion
+Bile acids act on the host through a set of nuclear and membrane receptors, and the strength of the evidence for any one bile acid–receptor pair varies widely. Panel a separates pairs supported by a physical binding measurement from pairs supported by a functional ligand assay, so the figure reports what kind of experiment exists for each pair rather than weighing one above the other. Pairs whose only support was genetic or pharmacological dependence (a knockout, knockdown or antagonist-blocked phenotype) were not included, because these show the receptor is required for an effect, not that the bile acid acts on it. Panel b shows what processes these receptors are normally involved in, drawn only from directly assayed GO annotations. 
+
+# Code
+Each panel has its own folder with its script and the inputs it reads:
+
+- `Figure 3/Panel_A_Heatmaps/` — `ba_receptor_heatmap.R` reads `ba_molecules.csv` and `ba_partners.csv` and writes the two heatmaps (binding and ligand). `Evidence/` holds the curation record: `ba_partners_audit.csv` (every pair considered, the panel it went into and why, and the paper and experiment supporting it), `VALIDATION_receptor_evidence.md`, and the upstream workbook `bile_acid_chain_evidence_v7.xlsx`.
+- `Figure 3/Panel_B_Receptor_Wheel/` — `ba_receptor_wheel.R` reads `rec_wheel_receptors.csv` and `rec_wheel_functions.csv` and writes the wheel. `check_wheel.py` is a Python check that no label overflows its tile. `METHODS.md` describes the data sources (with retrieval dates), the GO inclusion rules and the drawing rules.
+
+Run each script from inside its own folder with `source()`. Requires R with ggplot2 ≥ 3.4 (svglite and ragg optional).
+
+**The published figure was finished by hand in Illustrator**, so running the scripts gives the underlying plots, not the figure as published. Added by hand: the boxes around aging-associated bile acids and the two evidence-type side labels in panel a; all icons, a few reworded GO-term labels and label spacing in panel b; and the arrangement of the panels. Each script lists these in its header. The input CSVs are the curated versions used for the figure.

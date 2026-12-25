@@ -1,0 +1,56 @@
+molecule,sheet_row,partner,partner_type,evidence,direction,ref,checked_in,supporting_statement,direction_note
+LCA,1,TULP3,sirtuin-interacting protein,binds,unknown,R3,abstract,Lithocholic acid binds TULP3 to activate sirtuins and AMPK,
+LCA,1,VDR,nuclear receptor,binds,activates,R24; R81,abstract,VDR also functions as a receptor for LCA; crystal structures of VDR-LBD with LCA,VERIFIED at source [R24]: 'Activation of VDR by LCA or vitamin D induced expression in vivo of CYP3A.'
+LCA,1,PXR,nuclear receptor,ligand,activates,R79,abstract,PXR is activated by the toxic bile acid LCA and its 3-keto metabolite,
+LCA,1,FXR,nuclear receptor,ligand,activates,R80,abstract,"free and conjugated CDCA, LCA and DCA activated FXR; modulated FXR-coactivator interaction",
+LCA,1,TGR5,GPCR,ligand,activates,R33; R92,abstract,"TGR5 ligand assay: Kawamata 2003 (R92) shows cAMP production, [35S]GTPgS binding in membrane fractions, ERK activation and receptor internalisation in CHO cells expressing TGR5. NOTE: the abstract says 'bile acids' generically - the per-compound EC50 for LCA is in the paper's table, which is paywalled and NOT verified here. R33 remains the aging/muscle functional source.","LCA acts through TGR5-Akt; the antagonist in that experiment was the TOOL, not LCA."
+LCA,1,BK channel,ion channel (beta1 subunit),ligand,unknown,R87,abstract,"LCA, a cholane that activates BK channels via the accessory BK beta1 subunit",
+DCA,2,FXR,nuclear receptor,ligand,context-dependent,R80; R83; R35,abstract,DCA activated FXR (Parks 1999); antagonises intestinal FXR function (Fu 2019) - direction is context-dependent,Activates FXR (Parks 1999) but antagonises INTESTINAL FXR (Fu 2019).
+DCA,2,TGR5,GPCR,ligand,activates,R14; R92,abstract,"TGR5 ligand assay: Kawamata 2003 (R92) shows cAMP production, [35S]GTPgS binding in membrane fractions, ERK activation and receptor internalisation in CHO cells expressing TGR5. NOTE: the abstract says 'bile acids' generically - the per-compound EC50 for DCA is in the paper's table, which is paywalled and NOT verified here. R14 remains the muscle-atrophy functional source.",
+DCA,2,MRGPRX4,GPCR,ligand,activates,R59,abstract + full text,bile acids are natural ligands for MRGPRX4; DCA and DCA-3-sulfate most active CONTRARY: [R91] physiological albumin completely abrogated bile-salt activation of MRGPRX4.,
+DCA,2,STING,signalling adaptor,binds,unknown,R37,abstract,DCA binds the transmembrane domain of STING (PREPRINT),
+isoalloLCA,3,EphA2,receptor tyrosine kinase,binds,inhibits,R39,abstract,IALCA is an EphA2 antagonist; binds the ephrin-A1 pocket. Same paper: sparing FXR and TGR5,
+3-oxo-LCA,4,RORgt,nuclear receptor,binds,inhibits,R5,abstract,3-oxoLCA ... directly binding to RORgt,VERIFIED at source [R5]: '3-OxoLCA inhibited the differentiation of TH17 cells by directly binding to RORgt.'
+3-oxo-LCA,4,AR,nuclear receptor,binds,inhibits,R77,full text,AR-LBD competitor binding; IC50s,
+3-oxo-LCA,4,PXR,nuclear receptor,ligand,activates,R79,abstract,PXR is activated by LCA and its 3-keto metabolite,
+3-oxo-LCA,4,VDR,nuclear receptor,binds,activates,R81,abstract,crystal structure of VDR-LBD with 3-keto LCA,"VERIFIED at source [R81]: ternary crystal structures with the MED1 COACTIVATOR peptide, paper's stated aim is 'elucidating their agonistic mechanism' - agonist."
+isoLCA,5,RORgt,nuclear receptor,binds,inhibits,R6,full text,"IsoLCA bound directly to the RORgt LBD (KD 7.3 uM DSF, 24 uM SPR)",
+isoDCA,6,FXR,nuclear receptor,binds,inhibits,R8,full text,thermal shift of FXR-LBD; reduced GW4064 reporter; limited CDCA coactivator recruitment (antagonist),
+UDCA,7,TGR5,GPCR,ligand,activates,R27,abstract,UDCA effectively transactivated GPBAR1 in vitro,
+UDCA,7,GR,nuclear receptor,ligand,activates,R85,abstract,UDCA activates the glucocorticoid receptor into DNA-binding species CAVEAT: activates GR to a DNA-binding species but does NOT elicit transactivation [R85].,Activates GR to a DNA-binding species but does NOT elicit transactivation - not classical agonism.
+Glu-CA,8,FXR,nuclear receptor,ligand,activates,R11,full text,"bile acids conjugated with glutamate activated human FXR, CAR3, PXR, AHR and PPARa",
+Glu-CA,8,CAR3,nuclear receptor,ligand,activates,R11,full text,as above,
+Glu-CA,8,PXR,nuclear receptor,ligand,activates,R11; R78,full text,as above; Glu-CA increased PXR activation in organoids (Gentry),
+Glu-CA,8,AHR,transcription factor,ligand,activates,R11,full text,as above,
+Glu-CA,8,PPARa,nuclear receptor,ligand,activates,R11,full text,as above,
+Glu-CDCA,9,FXR,nuclear receptor,ligand,activates,R11,full text,as above,
+Glu-CDCA,9,CAR3,nuclear receptor,ligand,activates,R11,full text,as above,
+Glu-CDCA,9,PXR,nuclear receptor,ligand,activates,R11; R78,full text,as above; PXR agonist in Gentry's screen,
+Glu-CDCA,9,AHR,transcription factor,ligand,activates,R11,full text,as above,
+Glu-CDCA,9,PPARa,nuclear receptor,ligand,activates,R11,full text,as above,
+Leu-CA,10,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1.",
+Leu-CA,10,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+Leu-CDCA,11,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1.",
+Leu-CDCA,11,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+Phe-CA,12,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1.",
+Phe-CA,12,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+Phe-CDCA,13,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1.",
+Phe-CDCA,13,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+Tyr-CA,14,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1. L-TyrCA EC50 not calculable; D-TyrCA active",
+Tyr-CA,14,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+Tyr-CDCA,15,TGR5,GPCR,ligand,activates,R44,full text,"MBSCs activating ligands of TGR5 (Gs recruitment, cAMP); per-compound EC50 in Table 1.",
+Tyr-CDCA,15,FXR,nuclear receptor,ligand,activates,R44,full text,all 8 MBSC variants tested in FXR reporter; activation needs a bile-salt importer,
+3-butyryl-CA,17,FXR,nuclear receptor,ligand,inhibits,R20,abstract,3-O-acylated CAs inhibit intestinal FXR (class-level; inhibitor),
+cholyl-5-ASA,18,PPARg,nuclear receptor,ligand,activates,R21,abstract,markedly enhanced activation of PPAR-gamma in reporter assays (PREPRINT),
+alloLCA,19,TGR5,GPCR,ligand,activates,R46,abstract,allo-LCA functions as GPBAR1 agonist in vitro,
+alloLCA,19,RORgt,nuclear receptor,ligand,inhibits,R46,abstract,allo-LCA functions as RORgt inverse agonist in vitro,INVERSE agonist.
+Trp-CA,21,MRGPRE,GPCR,binds,activates,R48,abstract,Trp-CA is a ligand of MRGPRE; binding mode determined,Agonist - signals through MRGPRE-Gs-cAMP and MRGPRE-beta-arrestin-1-ALDOA.
+CA-MCY,22,FXR,nuclear receptor,ligand,inhibits,R57,full text,"ASSAYED species-level: FXR ANTAGONIST, IC50 19.9 uM against GW4064-driven activation, in a full-length human FXR / SRCP protein-protein interaction assay; no agonist activity at any concentration [R57]. Only 4 of the 10 BA-MCY species were assayed; CA-MCYO was tested and was INACTIVE, so the other species are NOT carried over.",
+CDCA-MCY,23,FXR,nuclear receptor,ligand,inhibits,R57,full text,"ASSAYED species-level: FXR ANTAGONIST, IC50 1.68 uM against GW4064-driven activation, in a full-length human FXR / SRCP protein-protein interaction assay; no agonist activity at any concentration [R57]. Only 4 of the 10 BA-MCY species were assayed; CA-MCYO was tested and was INACTIVE, so the other species are NOT carried over.",
+bMCA-MCY,24,FXR,nuclear receptor,ligand,inhibits,R57,full text,"ASSAYED species-level: FXR ANTAGONIST, IC50 104.5 uM against GW4064-driven activation, in a full-length human FXR / SRCP protein-protein interaction assay; no agonist activity at any concentration [R57]. Only 4 of the 10 BA-MCY species were assayed; CA-MCYO was tested and was INACTIVE, so the other species are NOT carried over.",
+GUDCA,25,FXR,nuclear receptor,ligand,inhibits,R82; R58,abstract,GUDCA identified as an intestinal FXR antagonist (Sun 2018),
+DCA-3S,26,MRGPRX4,GPCR,binds,activates,R88,abstract (PubMed),"cryo-EM structure of hX4(MRGPRX4)-Gq with 3-phosphated DCA (DCA-3P), an explicit MIMIC of endogenous DCA-3S; 3-sulfated BAs elevated in cholestatic patients with itch. REF CORRECTED: R59 never mentions sulfation. CAVEAT: structure is of the phosphate mimic, not DCA-3S itself. CONTRARY: [R91] reports physiological albumin abrogates BA activation of MRGPRX4.",
+3-oxo-D5-LCA,27,AR,nuclear receptor,binds,inhibits,R77,full text,AR-LBD competitor binding; IC50 119.4 nM,
+3-oxo-D4-LCA,28,AR,nuclear receptor,binds,inhibits,R77,full text,AR-LBD competitor binding; IC50 133.6 nM,
+3-oxo-D46-LCA,29,AR,nuclear receptor,binds,inhibits,R77,full text,AR-LBD competitor binding; IC50 99.7 nM,
+DCA,2,M3 muscarinic,GPCR,binds,inhibits,R89,abstract (PubMed),"Direct radioligand competition: DCA gave ~18.8% inhibition of [3H]-NMS binding at 100 uM (p<0.01) in CHO cells expressing rat M3. WEAK - no IC50 could be derived for DCA itself. Its CONJUGATES are the real ligands: deoxycholyltaurine (TDCA/DCT) IC50 170 uM and deoxycholylglycine (GDCA/DCG) IC50 250 uM, both M3 ANTAGONISTS, and both inhibit ACh-induced IP formation and MAPK phosphorylation. The conjugates are host re-conjugates, so they sit in near-misses, not the main table.",Competitive displacement of radioligand; the conjugates TDCA/GDCA are explicit M3 ANTAGONISTS.
